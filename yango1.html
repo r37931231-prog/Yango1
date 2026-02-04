@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YANGO</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system;
+            background-color: #f5f5f5;
+        }
+
+        .Menu {
+            background-color: white; 
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .section_logo {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo {
+            color: #FF3B30;
+            font-size: 32px;
+            font-weight: bold;
+            font-style: italic;
+            letter-spacing: -1px;
+        }
+
+        .adresse {
+            font-size: 13px;
+            color: #666;
+            margin-top: 2px;
+        }
+
+        .menu-burger {
+            width: 30px;
+            height: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            cursor: pointer;
+        }
+
+        .menu-burger span {
+            width: 100%;
+            height: 3px;
+            background-color: #333;
+            border-radius: 2px;
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .service-card {
+            background-color: white;
+            border-radius: 15px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+        }
+
+        .service-icon {
+            background-color: #FFE8E5;
+        }
+
+        .service-icon i {
+            color: #FF3B30;
+        }
+
+
+        .nom_service {
+            font-size: 15px;
+            font-weight: 500;
+            color: #333;
+        }
+
+        .sous_titre {
+            font-size: 12px;
+            color: #999;
+            margin-top: 3px;
+        }
+
+        .where-section {
+            background-color: white;
+            border-radius: 15px;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .where-content {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .where-icon {
+            font-size: 30px;
+        }
+
+        .where-text {
+            font-size: 16px;
+            font-weight: 500;
+            color: #333;
+        }
+
+        .arrow {
+            font-size: 20px;
+            color: #333;
+        }
+
+        .destinations {
+            background-color: white;
+            border-radius: 15px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .destination-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 12px 10px;
+            border-bottom: 1px solid #f0f0f0;
+            cursor: pointer;
+        }
+
+        .destination-item:last-child {
+            border-bottom: none;
+        }
+
+        .destination-icon {
+            font-size: 24px;
+            color: #999;
+        }
+
+        .destination-info {
+            flex: 1;
+        }
+
+        .destination-name {
+            font-size: 15px;
+            font-weight: 500;
+            color: #333;
+            margin-bottom: 3px;
+        }
+
+        .destination-address {
+            font-size: 12px;
+            color: #999;
+        }
+
+        .destination-time {
+            font-size: 13px;
+            color: #999;
+        }
+
+        .promo-banner {
+            background: linear-gradient(135deg, #FFE8E5 0%, #FFD5D0 100%);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .promo-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .promo-text {
+            font-size: 14px;
+            
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="Menu">
+        <div class="section_logo">
+            <div class="logo">YANGO</div>
+            <div class="adresse">Rue OKM-50, 20 <i class="fas fa-map-marker-alt" style="font-size: 11px;"></i></div>
+        </div>
+
+        <div class="menu-burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-motorcycle"></i>
+                </div>
+                <div class="nom_service">Livraison</div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-burger"></i>
+                </div>
+                <div class="nom_service">Food</div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-route"></i>
+                </div>
+                <div class="nom_service">Navigateur</div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-car"></i>
+                </div>
+                <div class="nom_service">Courses</div>
+                <div class="sous_titre">à partir de 4 min</div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <div class="nom_service">Cargo</div>
+            </div>
+        </div>
+        <div class="where-section">
+            <div class="where-content">
+                <div class="where-icon"><i class="fas fa-taxi" style="color: #FFB800;"></i></div>
+                <div class="where-text">Où allons-nous ?</div>
+            </div>
+            <div class="arrow"><i class="fas fa-chevron-right"></i></div>
+        </div>
+        <div class="destinations">
+            <div class="destination-item">
+                <div class="destination-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="destination-info">
+                    <div class="destination-name">Mosquée Khar Yalla</div>
+                    <div class="destination-address">35, Rue GY-618, Gr...ar, Région de Dakar</div>
+                </div>
+                <div class="destination-time">26 min</div>
+            </div>
+            <div class="destination-item">
+                <div class="destination-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="destination-info">
+                    <div class="destination-name">Rue GY-533, 23</div>
+                    <div class="destination-address">Grand Yoff, Parcelle...ar, Région de Dakar</div>
+                </div>
+                <div class="destination-time">24 min</div>
+            </div>
+            <div class="destination-item">
+                <div class="destination-icon"><i class="fas fa-plane"></i></div>
+                <div class="destination-info">
+                    <div class="destination-name">Aéroport Inter...Blaise-Diagne</div>
+                    <div class="destination-address">Blaise Diagne Inte...es, Republique du</div>
+                </div>
+                <div class="destination-time">1 hr 20 min</div>
+            </div>
+        </div>
+        <div class="promo-banner">
+            <div class="promo-title">Livraison<br>par coursier</div>
+            <div class="promo-text">Faites livrer un cadeau romantique à votre moitié 💝</div>
+        </div>
+
+    </div>
+</body>
+</html>
